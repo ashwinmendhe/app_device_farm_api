@@ -1,0 +1,86 @@
+{
+  "type": "session-definition",
+  "deviceParameters": {
+    "testType": "mobile-interact"
+  },
+  "brand": "Apple",
+  "sessionTypeId": "00008120-000469913643A01E",
+  "name": "iPhone 15",
+  "statusDeviceId": "00008120-000469913643A01E",
+  "sessionConfig": {
+    "placeholders": {
+      "small-deskew-config": {
+        "should_deskew": true,
+        "transformation_config": {
+          "top_left": [
+            1293,
+            1031
+          ],
+          "top_right": [
+            2896,
+            1072
+          ],
+          "bottom_left": [
+            1277,
+            1783
+          ],
+          "bottom_right": [
+            2912,
+            1804
+          ]
+        },
+        "out_height": 4096,
+        "out_width": 1896,
+        "flip_method": "clockwise"
+      }
+    },
+    "devices": {
+      "00008120-000469913643A01E": {
+        "platform": "IOS",
+        "capabilities": [
+          {
+            "name": "IOS_DEVICE_LOGGER_CAPABILITY"
+          },
+          {
+            "name": "IOS_STREAM_RECORD_CAPABILITY"
+          }
+        ]
+      },
+      "LOGITECH-28E4B6C3": {
+        "platform": "WEBCAM",
+        "capabilities": [
+          {
+            "name": "WEBCAM_STREAM_CAPABILITY",
+            "args": {
+              "channel_name": "00008120-000469913643A01E_media",
+              "deskew_config": {
+                "$placeholder": "small-deskew-config"
+              }
+            }
+          },
+          {
+            "name": "WEBCAM_RECORD_CAPABILITY",
+            "args": {
+              "deskew_config": {
+                "$placeholder": "small-deskew-config"
+              }
+            }
+          }
+        ]
+      },
+      "MZ-BLE-VMK-050": {
+        "platform": "BLE",
+        "capabilities": [
+          {
+            "name": "BLE_MOUSE_CAPABILITY",
+            "args": {
+              "product_id": "MZ-BLE-VMK-050-v1.2.1",
+              "channel_name": "00008120-000469913643A01E_interactions"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "controllerId": "mumbai-mac-gpaystaging"
+}

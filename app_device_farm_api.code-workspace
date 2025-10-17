@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "app_device_farm_api",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

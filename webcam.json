@@ -1,0 +1,24 @@
+{
+  "version": "new-arch-1.0",
+  "deviceId": "LOGITECH-28E4B6C3",
+  "platform": "WEBCAM",
+  "camera": {
+    "id": "0x2111000046d085e",
+    "lookupType": "unique_id",
+    "dimensions": {
+      "height": 2160,
+      "width": 4096
+    },
+    "inputStreamFormat": "YUY2",
+    "inputStreamFrameRate": "20/1",
+    "inputStreamType": "video/x-raw",
+    "videoBitrate": "2000"
+  },
+  "mic": {
+    "id": "10",
+    "lookupType": "unique_id"
+  },
+  "deviceParameters": {
+    "controllerId": "mumbai-mac-gpaystaging"
+  }
+}
